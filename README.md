@@ -6,8 +6,9 @@
 * B2B Rail Track Component Ordering System using third party inventory system also incorporates a stripe ordering system.
 
 # Freelance Website Business / Hosting
-* https://pagedesignwales.online/
+* https://pagedesignwales.online
 * https://pagedesignwales.co.uk
+* https://pagecyber.today
 
 # Fun Stuff - Creative Side Projects
 * You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101
