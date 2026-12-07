@@ -11,7 +11,7 @@
 * https://pagecyber.today
 
 # Fun Stuff - Creative Side Projects
-* You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101
+* You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101 system picks a list of instruments and styles and merges them together to make a unique sound track.
 * Real Time - All Sports Score Live Feed using API - https://scoringboard.today/
 * Real Time - TV Shows Website - What's on Now - using API - https://whatsontv.today/
 * Police Crime API stored in MYSQL and Analysis https://crimelocator.site/
