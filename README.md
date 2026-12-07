@@ -13,7 +13,7 @@
 * You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101
 * Real Time - All Sports Score Live Feed using API - https://scoringboard.today/
 * Real Time - TV Shows Website - What's on Now - using API - https://whatsontv.today/
-* Police Crime API stored in MYSQL and Analysis https://crimelocator.site/index.php
+* Police Crime API stored in MYSQL and Analysis https://crimelocator.site/.php
 
 * Crypto.com auto crypto trading bot - https://wctb.online/ note: Challenges included just getting a balance with the API which was a hard slog compared to most APIs
 
