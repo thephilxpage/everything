@@ -18,6 +18,7 @@
 * Automated travel website - https://exploretheglobe.co.uk/ challenges: integrating openai with wordpress and not breaking either.
 * Large Dataset Affiliate Website with 1000+ affiliate merchants combined there are 105 Million Products - https://koomazay.com/ challenges: huge dataset with differing merchant fields and quality of fields.
 * Crypto.com auto crypto trading bot - https://wctb.online/ challenges:  just getting a balance with the API which was a hard slog compared to most APIs, and not losing money on transaction fees.
+* Job Search Website - https://searchingforjobs.online/
 
 # Please Note
 Over 20+ years working in web development I have worked on 100s of websites some I have built that have now changed and some I have assisted building or maintained over a time period, therefore giving you links now would not be accurate to my involvement in the projects, but essentially I have worked on websites in most industries so probably better to discuss these projects in person.
