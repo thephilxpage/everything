@@ -16,7 +16,7 @@
 * Real Time - TV Shows Website - What's on Now - using API - https://whatsontv.today/
 * Police Crime API stored in MYSQL and Analysis https://crimelocator.site/
 * Automated travel website - https://exploretheglobe.co.uk/
-* Large Dataset Affiliate Website with 4000+ affiliates combining 105 Million Products - https://koomazay.com/
+* Large Dataset Affiliate Website with 1000+ affiliates combining 105 Million Products - https://koomazay.com/
 
 * Crypto.com auto crypto trading bot - https://wctb.online/ note: Challenges included just getting a balance with the API which was a hard slog compared to most APIs
 
