@@ -17,6 +17,7 @@
 * You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101 challenges: keeping music different each time, system picks a list of instruments and styles and merges them together to make a unique sound track.  Now has equaliser on latest songs.
 * Real Time - All Sports Score Live Feed using API - https://scoringboard.today/ challenges: deciding how to lay this out on a web page and mobile specific.
 * Real Time - TV Shows Website - What's on Now - using API - https://whatsontv.today/ challenges: deciding how to lay this out on a web page and mobile specific.
+* The 2 above sites are mentioned in this site - https://whatshallwedo.today/
 * Police Crime API stored in MYSQL and Analysis https://crimelocator.site/ challenges: type of content available as not up to date 3 months old data due to legal process.
 * Automated travel website - https://exploretheglobe.co.uk/ challenges: integrating openai with wordpress and not breaking either.
 * Large Dataset Affiliate Website with 1000+ affiliate merchants combined there are 105 Million Products - https://koomazay.com/ challenges: huge dataset with differing merchant fields and quality of fields.
