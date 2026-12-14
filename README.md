@@ -4,6 +4,9 @@
 * Large Component Level Commercial Door Business Ordering System in B2B Industry.
 * Commercial Rope Course Business Internal Management System & External Ordering System connected to Stripe with add on HR Function & Reporting.
 * B2B Rail Track Component Ordering System using third party inventory system also incorporates a stripe ordering system.
+* 100s of Gloss Websites
+* 100s of Estate Agent Websites
+* 100s of API Data Pulled Websites
 
 # Freelance Website Business / Hosting
 * https://pagedesignwales.online
