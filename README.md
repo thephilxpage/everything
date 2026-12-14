@@ -14,7 +14,7 @@
 * https://pagecyber.today
 
 # Fun Stuff - Creative Side Projects
-* You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101 challenges: keeping music different each time, system picks a list of instruments and styles and merges them together to make a unique sound track.
+* You Tube Music Channel - https://www.youtube.com/@InfiniteJukebox101 challenges: keeping music different each time, system picks a list of instruments and styles and merges them together to make a unique sound track.  Now has equaliser on latest songs.
 * Real Time - All Sports Score Live Feed using API - https://scoringboard.today/ challenges: deciding how to lay this out on a web page and mobile specific.
 * Real Time - TV Shows Website - What's on Now - using API - https://whatsontv.today/ challenges: deciding how to lay this out on a web page and mobile specific.
 * Police Crime API stored in MYSQL and Analysis https://crimelocator.site/ challenges: type of content available as not up to date 3 months old data due to legal process.
